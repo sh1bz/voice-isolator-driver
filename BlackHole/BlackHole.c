@@ -150,15 +150,15 @@ struct ObjectInfo {
 
 
 #ifndef kDriver_Name
-#define                             kDriver_Name                        "BlackHole"
+#define                             kDriver_Name                        "Voice Isolator Mic"
 #endif
 
 #ifndef kPlugIn_BundleID
-#define                             kPlugIn_BundleID                    "audio.existential.BlackHole2ch"
+#define                             kPlugIn_BundleID                    "com.sh1bz.voiceisolator.driver"
 #endif
 
 #ifndef kPlugIn_Icon
-#define                             kPlugIn_Icon                        "BlackHole.icns"
+#define                             kPlugIn_Icon                        "VoiceIsolatorMic.icns"
 #endif
 
 #ifndef kHas_Driver_Name_Format
@@ -228,7 +228,7 @@ struct ObjectInfo {
 
 
 #ifndef kManufacturer_Name
-#define                             kManufacturer_Name                  "Existential Audio Inc."
+#define                             kManufacturer_Name                  "sh1bz"
 #endif
 
 #define                             kLatency_Frame_Size                 0
@@ -777,7 +777,7 @@ static OSStatus	BlackHole_Initialize(AudioServerPlugInDriverRef inDriver, AudioS
 	//	set the box name directly as a last resort
 	if(gBox_Name == NULL)
 	{
-		gBox_Name = CFSTR("BlackHole Box");
+		gBox_Name = CFSTR("Voice Isolator Box");
 	}
 	
 	//	calculate the host ticks per frame
@@ -1909,14 +1909,14 @@ static OSStatus	BlackHole_GetBoxPropertyData(AudioServerPlugInDriverRef inDriver
 		case kAudioObjectPropertyModelName:
 			//	This is the human readable name of the maker of the box.
 			FailWithAction(inDataSize < sizeof(CFStringRef), theAnswer = kAudioHardwareBadPropertySizeError, Done, "BlackHole_GetBoxPropertyData: not enough space for the return value of kAudioObjectPropertyManufacturer for the box");
-			*((CFStringRef*)outData) = CFSTR("BlackHole");
+			*((CFStringRef*)outData) = CFSTR("Voice Isolator Mic");
 			*outDataSize = sizeof(CFStringRef);
 			break;
 			
 		case kAudioObjectPropertyManufacturer:
 			//	This is the human readable name of the maker of the box.
 			FailWithAction(inDataSize < sizeof(CFStringRef), theAnswer = kAudioHardwareBadPropertySizeError, Done, "BlackHole_GetBoxPropertyData: not enough space for the return value of kAudioObjectPropertyManufacturer for the box");
-			*((CFStringRef*)outData) = CFSTR("Existential Audio Inc.");
+			*((CFStringRef*)outData) = CFSTR("sh1bz");
 			*outDataSize = sizeof(CFStringRef);
 			break;
 			
