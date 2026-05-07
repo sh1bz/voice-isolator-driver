@@ -16,6 +16,9 @@ DRIVER_OUT="$BUILD_DIR/VoiceIsolatorMic.driver"
 rm -rf "$BUILD_DIR"
 mkdir -p "$DERIVED"
 
+# Always build unsigned. We sign the bundle post-hoc with codesign(1)
+# below if SIGN_ID is set. This sidesteps Xcode's automatic-provisioning
+# conflict that fires when CODE_SIGN_IDENTITY is overridden on the command line.
 xcodebuild \
   -project "$PROJECT" \
   -scheme "$SCHEME" \
@@ -25,8 +28,9 @@ xcodebuild \
   ONLY_ACTIVE_ARCH=NO \
   MACOSX_DEPLOYMENT_TARGET=13.0 \
   GCC_PREPROCESSOR_DEFINITIONS='$GCC_PREPROCESSOR_DEFINITIONS kNumber_Of_Channels=2' \
-  ${SIGN_ID:+CODE_SIGN_IDENTITY="$SIGN_ID"} \
-  ${SIGN_ID:-CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO} \
+  CODE_SIGN_IDENTITY="" \
+  CODE_SIGNING_REQUIRED=NO \
+  CODE_SIGNING_ALLOWED=NO \
   clean build
 
 # Xcode emits the bundle as BlackHole.driver (because TARGET_NAME is BlackHole).
