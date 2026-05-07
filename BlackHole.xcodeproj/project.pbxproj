@@ -15,7 +15,7 @@
 		3D8966422849C318002AB3F0 /* CoreAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D7477EC157823CF00412279 /* CoreAudio.framework */; };
 		3D8966432849C318002AB3F0 /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D7477AC1578168D00412279 /* CoreFoundation.framework */; };
 		3D8966462849C318002AB3F0 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 03FDCADB233FAE0500101681 /* LICENSE */; };
-		3D8966472849C318002AB3F0 /* BlackHole.icns in Resources */ = {isa = PBXBuildFile; fileRef = 03FDCAD9233F235500101681 /* BlackHole.icns */; };
+		3D8966472849C318002AB3F0 /* VoiceIsolatorMic.icns in Resources */ = {isa = PBXBuildFile; fileRef = 03FDCAD9233F235500101681 /* VoiceIsolatorMic.icns */; };
 		3D8966482849C318002AB3F0 /* CHANGELOG.md in Resources */ = {isa = PBXBuildFile; fileRef = 039FF2572341B6E800400D7A /* CHANGELOG.md */; };
 /* End PBXBuildFile section */
 
@@ -33,7 +33,7 @@
 
 /* Begin PBXFileReference section */
 		039FF2572341B6E800400D7A /* CHANGELOG.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
-		03FDCAD9233F235500101681 /* BlackHole.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = BlackHole.icns; sourceTree = "<group>"; };
+		03FDCAD9233F235500101681 /* VoiceIsolatorMic.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = VoiceIsolatorMic.icns; sourceTree = "<group>"; };
 		03FDCADB233FAE0500101681 /* LICENSE */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
 		2D616EF215B8C82500D598BD /* BlackHole.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = BlackHole.c; sourceTree = "<group>"; };
 		2D7477AC1578168D00412279 /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
@@ -80,7 +80,7 @@
 			isa = PBXGroup;
 			children = (
 				3D08380E284A7DE100C69403 /* BlackHole.plist */,
-				03FDCAD9233F235500101681 /* BlackHole.icns */,
+				03FDCAD9233F235500101681 /* VoiceIsolatorMic.icns */,
 				2D616EF215B8C82500D598BD /* BlackHole.c */,
 			);
 			path = BlackHole;
@@ -231,7 +231,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				3D8966462849C318002AB3F0 /* LICENSE in Resources */,
-				3D8966472849C318002AB3F0 /* BlackHole.icns in Resources */,
+				3D8966472849C318002AB3F0 /* VoiceIsolatorMic.icns in Resources */,
 				3D8966482849C318002AB3F0 /* CHANGELOG.md in Resources */,
 				3D083818284A7F1200C69403 /* VERSION in Resources */,
 				3D083819284A7F1500C69403 /* README.md in Resources */,
