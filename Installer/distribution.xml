@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+  <title>Voice Isolator Mic</title>
+  <organization>com.sh1bz.voiceisolator</organization>
+  <domains enable_localSystem="true"/>
+  <options customize="never" require-scripts="true" rootVolumeOnly="true"/>
+  <pkg-ref id="com.sh1bz.voiceisolator.driver"/>
+  <choices-outline>
+    <line choice="default">
+      <line choice="com.sh1bz.voiceisolator.driver"/>
+    </line>
+  </choices-outline>
+  <choice id="default"/>
+  <choice id="com.sh1bz.voiceisolator.driver" visible="false">
+    <pkg-ref id="com.sh1bz.voiceisolator.driver"/>
+  </choice>
+  <pkg-ref id="com.sh1bz.voiceisolator.driver" version="0.1.0" auth="root">VoiceIsolatorMicComponent.pkg</pkg-ref>
+</installer-gui-script>

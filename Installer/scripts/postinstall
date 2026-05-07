@@ -1,3 +1,5 @@
 #!/bin/sh
-
-sudo chown -R root:wheel /Library/Audio/Plug-Ins/HAL/BlackHole*ch.driver
+# Fix ownership and restart coreaudiod so the new device shows up immediately.
+chown -R root:wheel /Library/Audio/Plug-Ins/HAL/VoiceIsolatorMic.driver
+killall -9 coreaudiod 2>/dev/null || true
+exit 0
